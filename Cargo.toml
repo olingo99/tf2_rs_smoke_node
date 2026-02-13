@@ -1,0 +1,22 @@
+[package]
+name = "tf2_rs_smoke_node"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rclrs = "0.7"
+std_msgs = "*"
+sensor_msgs = "*"
+geometry_msgs = "*"
+tf2_rs = {path = "../tf2_rs"}
+tf2_msgs = "*"
+builtin_interfaces = "*"
+
+[[bin]]
+name = "tf2_rs_smoke_lookup"
+path = "src/tf2_rs_smoke_lookup.rs"
+
+
+[[bin]]
+name = "tf2_rs_smoke_pc2"
+path = "src/tf2_rs_smoke_pc2.rs"
